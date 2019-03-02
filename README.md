@@ -6,7 +6,7 @@ AIML was developed by the Alicebot free software community and Dr. Richard S. Wa
 
 AIML is used to create or customize Alicebot which is a chat-box application based on A.L.I.C.E. (Artificial Linguistic Internet Computer Entity) free software.
 
-This is a practice repo where I have tried replicating [this](https://github.com/sohelamin/chatbot) project with some additional AI-ML files.
+This is a practice repo where I have tried replicating [this](https://github.com/goal31121/chatbot) project with some additional AI-ML files.
 
 | Tags | Description |
 | ----- | ---- |
@@ -51,9 +51,3 @@ This is a practice repo where I have tried replicating [this](https://github.com
 ## Screenshot
 
 ![](https://github.com/MowlanicaBilla/AI-ML_ChatBot/blob/master/Chatbot.png)
-
-
-##### References
-1. https://www.tutorialspoint.com/aiml/
-2. https://www.devdungeon.com/content/ai-chat-bot-python-aiml
-
